@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Starhui Dev
+    url: https://github.com/starhui-dev
+    about: Browse Starhui Dev projects and repositories.
+  - name: Website
+    url: https://starhui.cc
+    about: Visit the Starhui website.
